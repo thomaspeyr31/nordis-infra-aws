@@ -1,0 +1,105 @@
+{
+    "failed_checks": [
+        {
+            "file": "/compute.tf",
+            "findings": [
+                {
+                    "resource": "aws_ebs_volume.donnees",
+                    "check_ids": [
+                        "CKV_AWS_189"
+                    ]
+                },
+                {
+                    "resource": "aws_instance.vm[\"CLI01\"]",
+                    "check_ids": [
+                        "CKV2_AWS_41",
+                        "CKV_AWS_126",
+                        "CKV_AWS_135"
+                    ]
+                },
+                {
+                    "resource": "aws_instance.vm[\"DC01\"]",
+                    "check_ids": [
+                        "CKV2_AWS_41",
+                        "CKV_AWS_126",
+                        "CKV_AWS_135"
+                    ]
+                },
+                {
+                    "resource": "aws_instance.vm[\"DC02\"]",
+                    "check_ids": [
+                        "CKV2_AWS_41",
+                        "CKV_AWS_126",
+                        "CKV_AWS_135"
+                    ]
+                },
+                {
+                    "resource": "aws_instance.vm[\"LNX01\"]",
+                    "check_ids": [
+                        "CKV2_AWS_41",
+                        "CKV_AWS_126",
+                        "CKV_AWS_135"
+                    ]
+                },
+                {
+                    "resource": "aws_instance.vm[\"LNX02\"]",
+                    "check_ids": [
+                        "CKV2_AWS_41",
+                        "CKV_AWS_126",
+                        "CKV_AWS_135"
+                    ]
+                },
+                {
+                    "resource": "aws_instance.vm[\"SRV02\"]",
+                    "check_ids": [
+                        "CKV2_AWS_41",
+                        "CKV_AWS_126",
+                        "CKV_AWS_135"
+                    ]
+                }
+            ]
+        },
+        {
+            "file": "/security.tf",
+            "findings": [
+                {
+                    "resource": "aws_security_group.sg_fw_wan",
+                    "check_ids": [
+                        "CKV_AWS_382"
+                    ]
+                },
+                {
+                    "resource": "aws_security_group.sg_internal_default",
+                    "check_ids": [
+                        "CKV_AWS_382"
+                    ]
+                }
+            ]
+        },
+        {
+            "file": "/vpc.tf",
+            "findings": [
+                {
+                    "resource": "aws_eip.fw01",
+                    "check_ids": [
+                        "CKV2_AWS_19"
+                    ]
+                },
+                {
+                    "resource": "aws_instance.fw01",
+                    "check_ids": [
+                        "CKV2_AWS_41",
+                        "CKV_AWS_126",
+                        "CKV_AWS_135"
+                    ]
+                },
+                {
+                    "resource": "aws_vpc.nordis_vpc",
+                    "check_ids": [
+                        "CKV2_AWS_11"
+                    ]
+                }
+            ]
+        }
+    ]
+}
