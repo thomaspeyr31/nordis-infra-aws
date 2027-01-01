@@ -82,6 +82,10 @@ outils/nordis-tunnel.sh      # tunnel + port forwards, reconnects on its own; Ct
 
 Start, stop and recovery procedures: [operations handbook](tp1-infrastructure/docs/exploitation.md) (French).
 
+## Security checks
+
+Every pull request to `main` is scanned: Gitleaks looks for secrets in the commits, and Checkov checks the Terraform code. Checkov fails on any finding that has not been reviewed. Fixed and accepted findings are explained in [SECURITY.md](SECURITY.md) (French).
+
 ## Confidentiality
 
 - No secrets in the repository: Terraform state, local variables and keys are excluded by `.gitignore`; passwords are typed when the scripts run.

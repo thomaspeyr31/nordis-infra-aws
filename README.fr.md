@@ -81,6 +81,10 @@ outils/nordis-tunnel.sh      # tunnel + redirections, se reconnecte seul ; Ctrl+
 
 Démarrage, arrêt et procédures de reprise : [dossier d'exploitation](tp1-infrastructure/docs/exploitation.md).
 
+## Contrôles de sécurité
+
+Chaque pull request vers `main` est analysée : Gitleaks cherche des secrets dans les commits et Checkov vérifie le Terraform. Checkov échoue sur toute alerte qui n'a pas été examinée. Les alertes corrigées et acceptées sont expliquées dans [SECURITY.md](SECURITY.md).
+
 ## Confidentialité
 
 - Aucun secret dans le dépôt : état Terraform, variables locales et clés sont exclus par `.gitignore`, les mots de passe sont saisis à l'exécution des scripts.

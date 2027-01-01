@@ -270,6 +270,10 @@ resource "aws_instance" "fw01" {
     encrypted   = true
   }
 
+  metadata_options {
+    http_tokens = "required" # IMDSv2 uniquement
+  }
+
   # Après la conversion, l'instance est OPNsense : ne jamais la recréer
   # parce qu'une nouvelle image FreeBSD est sortie.
   lifecycle {

@@ -81,3 +81,14 @@ resource "aws_security_group" "sg_internal_default" {
     Name = "sg-internal-default"
   }
 }
+
+# --- Groupe par défaut du VPC ---
+# Sans règle, il bloque tout : une machine créée sans groupe de sécurité
+# reste isolée au lieu de communiquer avec les autres.
+resource "aws_default_security_group" "nordis" {
+  vpc_id = aws_vpc.nordis_vpc.id
+
+  tags = {
+    Name = "sg-default-bloque"
+  }
+}
